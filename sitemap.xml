@@ -1,31 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://issam9.github.io/ml-blog/2021/08/30/Darija-LM.html</loc>
-<lastmod>2021-08-30T00:00:00-05:00</lastmod>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/2021/10/19/Finetune-DziriBERT.html</loc>
-<lastmod>2021-10-19T00:00:00-05:00</lastmod>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/nlp/pretraining/2022/07/28/pretraining.html</loc>
-<lastmod>2022-07-28T00:00:00-05:00</lastmod>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/about/</loc>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/</loc>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/search/</loc>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/categories/</loc>
-</url>
-<url>
-<loc>https://issam9.github.io/ml-blog/google6a09ba114db010d3.html</loc>
-<lastmod>2022-07-28T13:49:47-05:00</lastmod>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://issam9.github.io/ml-blog/blog.html</loc>
+    <lastmod>2026-11-28T14:25:09.238Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/ml-blog/publications.html</loc>
+    <lastmod>2026-11-28T14:25:09.243Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/ml-blog/posts/pretraining-is-all-you-need/index.html</loc>
+    <lastmod>2026-11-28T14:25:09.243Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/ml-blog/posts/darija-lm/index.html</loc>
+    <lastmod>2026-11-28T14:25:09.242Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/ml-blog/posts/finetune-dziribert/index.html</loc>
+    <lastmod>2026-11-28T14:25:09.242Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/ml-blog/index.html</loc>
+    <lastmod>2026-11-28T14:25:09.238Z</lastmod>
+  </url>
 </urlset>

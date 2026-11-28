@@ -1,0 +1,10 @@
+[
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/posts/pretraining-is-all-you-need/index.html",
+      "/posts/finetune-dziribert/index.html",
+      "/posts/darija-lm/index.html"
+    ]
+  }
+]
