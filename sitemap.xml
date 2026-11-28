@@ -1,27 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://issam9.github.io/ml-blog/blog.html</loc>
-    <lastmod>2026-11-28T14:25:09.238Z</lastmod>
+    <loc>https://issam9.github.io/blog.html</loc>
+    <lastmod>2026-11-28T14:54:20.724Z</lastmod>
   </url>
   <url>
-    <loc>https://issam9.github.io/ml-blog/publications.html</loc>
-    <lastmod>2026-11-28T14:25:09.243Z</lastmod>
+    <loc>https://issam9.github.io/publications.html</loc>
+    <lastmod>2026-11-28T14:54:20.738Z</lastmod>
   </url>
   <url>
-    <loc>https://issam9.github.io/ml-blog/posts/pretraining-is-all-you-need/index.html</loc>
-    <lastmod>2026-11-28T14:25:09.243Z</lastmod>
+    <loc>https://issam9.github.io/posts/finetune-dziribert/index.html</loc>
+    <lastmod>2026-11-28T14:54:20.737Z</lastmod>
   </url>
   <url>
-    <loc>https://issam9.github.io/ml-blog/posts/darija-lm/index.html</loc>
-    <lastmod>2026-11-28T14:25:09.242Z</lastmod>
+    <loc>https://issam9.github.io/posts/darija-lm/index.html</loc>
+    <lastmod>2026-11-28T14:54:20.736Z</lastmod>
   </url>
   <url>
-    <loc>https://issam9.github.io/ml-blog/posts/finetune-dziribert/index.html</loc>
-    <lastmod>2026-11-28T14:25:09.242Z</lastmod>
+    <loc>https://issam9.github.io/posts/pretraining-is-all-you-need/index.html</loc>
+    <lastmod>2026-11-28T14:54:20.738Z</lastmod>
   </url>
   <url>
-    <loc>https://issam9.github.io/ml-blog/index.html</loc>
-    <lastmod>2026-11-28T14:25:09.238Z</lastmod>
+    <loc>https://issam9.github.io/posts/attention-masking-reading-times/index.html</loc>
+    <lastmod>2026-11-28T14:54:20.736Z</lastmod>
+  </url>
+  <url>
+    <loc>https://issam9.github.io/index.html</loc>
+    <lastmod>2026-11-28T14:54:20.724Z</lastmod>
   </url>
 </urlset>

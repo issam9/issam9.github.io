@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/attention-masking-reading-times/index.html",
       "/posts/pretraining-is-all-you-need/index.html",
       "/posts/finetune-dziribert/index.html",
       "/posts/darija-lm/index.html"
