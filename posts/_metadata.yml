@@ -3,3 +3,4 @@ freeze: true
 author: "Abderrahmane Issam"
 title-block-banner: false
 toc: true
+citation: true

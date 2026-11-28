@@ -6,7 +6,7 @@ project:
 website:
   title: "Abderrahmane Issam"
   description: "PhD candidate at Maastricht University working on Speech Translation, Interpretability, and Computational Psycholinguistics."
-  site-url: "https://issam9.github.io/ml-blog"
+  site-url: "https://issam9.github.io"
   favicon: favicon.svg
   search:
     location: navbar
