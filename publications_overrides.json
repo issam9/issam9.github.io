@@ -1,0 +1,21 @@
+{
+    "exclude_dois": [],
+    "exclude_ids": [],
+    "extra_links": {},
+    "manual_publications": [
+        {
+            "title": "Goud.ma: a News Article Dataset for Summarization in Moroccan Darija",
+            "authors": [
+                "Abderrahmane Issam",
+                "Khalil Mrini"
+            ],
+            "year": 2022,
+            "date": "2022-04-29",
+            "venue": "3rd Workshop on African Natural Language Processing (AfricaNLP @ ICLR)",
+            "links": {
+                "OpenReview": "https://openreview.net/forum?id=BMVq5MELb9",
+                "PDF": "https://openreview.net/pdf?id=BMVq5MELb9"
+            }
+        }
+    ]
+}

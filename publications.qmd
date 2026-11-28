@@ -1,0 +1,8 @@
+---
+title: "Publications"
+toc: true
+toc-depth: 2
+page-layout: article
+---
+
+{{< include _publications_list.md >}}

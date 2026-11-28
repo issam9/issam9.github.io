@@ -1,0 +1,5 @@
+# Options specified here will apply to all posts in this folder
+freeze: true
+author: "Abderrahmane Issam"
+title-block-banner: false
+toc: true

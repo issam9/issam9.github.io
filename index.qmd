@@ -1,0 +1,23 @@
+---
+title: "Abderrahmane Issam"
+image: myphoto.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/issam9
+    - icon: twitter-x
+      text: Twitter
+      href: https://twitter.com/abdrahman_issam
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/abderrahmane-issam-05723a171
+    - icon: mortarboard-fill
+      text: Scholar
+      href: https://scholar.google.com/citations?user=eBMp5_wAAAAJ&hl=en
+---
+
+I am Abderrahmane Issam, a PhD candidate at Maastricht University in the Netherlands. I work on Speech Translation, Interpretability and Computational Psycholinguistics.

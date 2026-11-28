@@ -1,0 +1,113 @@
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+code, pre, .sourceCode {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Clean post listing cards */
+.quarto-post {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+}
+
+.quarto-post .listing-title {
+  font-size: 1.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.quarto-post .listing-description {
+  opacity: 0.85;
+  margin-bottom: 0.6rem;
+}
+
+.quarto-post .listing-categories .listing-category {
+  font-size: 0.75rem;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+
+/* Rounded code blocks and figures */
+div.sourceCode {
+  border-radius: 8px;
+}
+
+figure img, .quarto-figure img {
+  border-radius: 6px;
+}
+
+/* Publications list */
+.pub-item {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+}
+
+.pub-item:last-child {
+  border-bottom: none;
+}
+
+.pub-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  margin-bottom: 0.25rem;
+}
+
+.pub-authors {
+  font-size: 0.92rem;
+  opacity: 0.85;
+  margin-bottom: 0.2rem;
+}
+
+.pub-venue {
+  font-size: 0.88rem;
+  font-style: italic;
+  opacity: 0.75;
+  margin-bottom: 0.45rem;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.pub-link {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.pub-link:hover {
+  opacity: 1;
+  text-decoration: none;
+}

@@ -1,0 +1,38 @@
+project:
+  type: website
+  resources:
+    - google6a09ba114db010d3.html
+
+website:
+  title: "Abderrahmane Issam"
+  description: "PhD candidate at Maastricht University working on Speech Translation, Interpretability, and Computational Psycholinguistics."
+  site-url: "https://issam9.github.io/ml-blog"
+  favicon: favicon.svg
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    right:
+      - blog.qmd
+      - publications.qmd
+      - icon: github
+        href: https://github.com/issam9
+        aria-label: GitHub
+      - icon: twitter-x
+        href: https://twitter.com/abdrahman_issam
+        aria-label: Twitter
+      - icon: linkedin
+        href: https://www.linkedin.com/in/abderrahmane-issam-05723a171
+        aria-label: LinkedIn
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.css]
+      dark: [darkly, styles.css]
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
+    link-external-newwindow: true

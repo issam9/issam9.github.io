@@ -1,0 +1,32 @@
+name: Publish Quarto Blog
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Refresh publications from OpenAlex every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  push:
+    branches: [master]
+
+permissions:
+  contents: write
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest publications from OpenAlex
+        run: python3 scripts/fetch_publications.py
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render and Publish
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
